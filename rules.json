@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Intento de login externo fallido",
+        "conditions": {
+            "type": "login",
+            "source": "external",
+            "success": false
+        },
+        "action": "Generar alerta"
+    },
+    {
+        "name": "Acceso a archivo confidencial",
+        "conditions": {
+            "type": "file_access",
+            "filename": "secret.docx"
+        },
+        "action": "Registrar incidente"
+    }
+]
